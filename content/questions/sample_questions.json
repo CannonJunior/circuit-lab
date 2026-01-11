@@ -1,0 +1,426 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "question_text": "What is the current through a 10Ω resistor with 5V across it?",
+      "question_type": "multiple_choice",
+      "topic_id": "2.2",
+      "difficulty": 2,
+      "answers": [
+        {
+          "text": "0.5 A",
+          "correct": true,
+          "explanation": "✅ Correct! Using Ohm's Law: I = V/R = 5V/10Ω = 0.5A",
+          "teaching_point": "Remember: Current (I) = Voltage (V) ÷ Resistance (R)"
+        },
+        {
+          "text": "2 A",
+          "correct": false,
+          "explanation": "❌ This would be if you divided R by V instead (10/5). The correct formula is I = V/R, not R/V",
+          "common_mistake": "Inverting the division in Ohm's Law"
+        },
+        {
+          "text": "50 A",
+          "correct": false,
+          "explanation": "❌ This is V×R (5×10=50). The correct formula is I = V/R (division, not multiplication)",
+          "common_mistake": "Multiplying V×R instead of dividing V/R"
+        },
+        {
+          "text": "0.05 A",
+          "correct": false,
+          "explanation": "❌ This looks like you divided 0.5 by 10 again. Remember: I = V/R = 5/10 = 0.5A (just one division!)",
+          "common_mistake": "Double division error"
+        }
+      ],
+      "solution_steps": [
+        "1. Identify what we know: V=5V, R=10Ω",
+        "2. Identify what we're solving for: I (current)",
+        "3. Choose the formula: I = V/R (Ohm's Law)",
+        "4. Substitute values: I = 5V / 10Ω",
+        "5. Calculate: I = 0.5 A",
+        "6. Check units: Volts/Ohms = Amps ✓"
+      ],
+      "lesson_reference": "level_2_ohms_law"
+    },
+    {
+      "id": 2,
+      "question_text": "In a series circuit with three resistors (R1=2Ω, R2=3Ω, R3=5Ω), what is the total resistance?",
+      "question_type": "multiple_choice",
+      "topic_id": "4.3",
+      "difficulty": 2,
+      "answers": [
+        {
+          "text": "10Ω",
+          "correct": true,
+          "explanation": "✅ Correct! In series, total resistance = R1 + R2 + R3 = 2Ω + 3Ω + 5Ω = 10Ω",
+          "teaching_point": "In series circuits, resistances simply ADD together"
+        },
+        {
+          "text": "0.97Ω",
+          "correct": false,
+          "explanation": "❌ This is the formula for PARALLEL resistors (1/Rtotal = 1/R1 + 1/R2 + 1/R3). For SERIES, we just add: 2+3+5=10Ω",
+          "common_mistake": "Using parallel formula for series circuit"
+        },
+        {
+          "text": "30Ω",
+          "correct": false,
+          "explanation": "❌ This is R1×R2×R3 (2×3×5=30). We don't multiply resistances. For series: R1+R2+R3 = 10Ω",
+          "common_mistake": "Multiplying instead of adding"
+        },
+        {
+          "text": "3.33Ω",
+          "correct": false,
+          "explanation": "❌ This is the average (10/3). We don't average resistances. For series, we ADD them: 2+3+5=10Ω",
+          "common_mistake": "Taking the average instead of sum"
+        }
+      ],
+      "solution_steps": [
+        "1. Identify: Series circuit with 3 resistors",
+        "2. Formula for series: Rtotal = R1 + R2 + R3",
+        "3. Substitute: Rtotal = 2Ω + 3Ω + 5Ω",
+        "4. Add: Rtotal = 10Ω",
+        "5. Remember: Series = current same everywhere, resistances ADD"
+      ],
+      "lesson_reference": "level_4_series_circuits"
+    },
+    {
+      "id": 3,
+      "question_text": "Two resistors (R1=6Ω and R2=3Ω) are connected in parallel. What is the total resistance?",
+      "question_type": "multiple_choice",
+      "topic_id": "5.3",
+      "difficulty": 3,
+      "answers": [
+        {
+          "text": "2Ω",
+          "correct": true,
+          "explanation": "✅ Correct! Using 1/Rtotal = 1/R1 + 1/R2: 1/Rtotal = 1/6 + 1/3 = 1/6 + 2/6 = 3/6 = 1/2, so Rtotal = 2Ω. Or use shortcut: (6×3)/(6+3) = 18/9 = 2Ω",
+          "teaching_point": "Parallel resistance is ALWAYS less than the smallest resistor. Here 2Ω < 3Ω ✓"
+        },
+        {
+          "text": "9Ω",
+          "correct": false,
+          "explanation": "❌ This is R1+R2 (6+3=9), which is the SERIES formula. For PARALLEL, use 1/Rtotal = 1/R1 + 1/R2, giving 2Ω",
+          "common_mistake": "Using series formula for parallel circuit"
+        },
+        {
+          "text": "4.5Ω",
+          "correct": false,
+          "explanation": "❌ This is the average (9/2). Don't average! Use 1/Rtotal = 1/6 + 1/3 = 1/2, so Rtotal = 2Ω",
+          "common_mistake": "Averaging the resistances"
+        },
+        {
+          "text": "18Ω",
+          "correct": false,
+          "explanation": "❌ This is R1×R2 (6×3=18). You're close! The correct formula is (R1×R2)/(R1+R2) = 18/9 = 2Ω",
+          "common_mistake": "Forgetting to divide by (R1+R2) in the two-resistor shortcut"
+        }
+      ],
+      "solution_steps": [
+        "1. Identify: Parallel circuit with 2 resistors",
+        "2. Formula: 1/Rtotal = 1/R1 + 1/R2",
+        "3. Substitute: 1/Rtotal = 1/6 + 1/3",
+        "4. Find common denominator: 1/Rtotal = 1/6 + 2/6 = 3/6",
+        "5. Simplify: 1/Rtotal = 1/2",
+        "6. Invert: Rtotal = 2Ω",
+        "7. Check: 2Ω < 3Ω (smallest resistor) ✓"
+      ],
+      "lesson_reference": "level_5_parallel_circuits"
+    },
+    {
+      "id": 4,
+      "question_text": "What does the resistor color code Orange-Orange-Brown represent?",
+      "question_type": "multiple_choice",
+      "topic_id": "6.1",
+      "difficulty": 2,
+      "answers": [
+        {
+          "text": "330Ω",
+          "correct": true,
+          "explanation": "✅ Correct! Orange=3, Orange=3, Brown=×10¹. So: 33 × 10 = 330Ω",
+          "teaching_point": "First two bands are digits, third band is multiplier (power of 10)"
+        },
+        {
+          "text": "33Ω",
+          "correct": false,
+          "explanation": "❌ You got the first two digits right (Orange=3, Orange=3 = 33), but forgot the multiplier! Brown=×10, so 33×10 = 330Ω",
+          "common_mistake": "Forgetting to apply the multiplier band"
+        },
+        {
+          "text": "3,300Ω",
+          "correct": false,
+          "explanation": "❌ Close! But Brown is ×10 (not ×100). Orange-Orange-Brown = 33×10 = 330Ω. For 3,300Ω you'd need Orange-Orange-Red",
+          "common_mistake": "Confusing Brown (×10) with Red (×100)"
+        },
+        {
+          "text": "331Ω",
+          "correct": false,
+          "explanation": "❌ You might be adding the bands (3+3+1=7 or 331). That's not how it works! It's: (first digit)(second digit) × (multiplier). So 33×10 = 330Ω",
+          "common_mistake": "Adding bands instead of using place value"
+        }
+      ],
+      "solution_steps": [
+        "1. Identify the colors: Orange-Orange-Brown",
+        "2. First band (Orange) = 3",
+        "3. Second band (Orange) = 3",
+        "4. Third band (Brown) = multiplier ×10¹ = ×10",
+        "5. Combine: 33 × 10 = 330Ω",
+        "6. Remember: First two digits, then multiply by power of 10"
+      ],
+      "lesson_reference": "level_6_components"
+    },
+    {
+      "id": 5,
+      "question_text": "A circuit has a 9V battery and draws 3A of current. What is the total resistance?",
+      "question_type": "multiple_choice",
+      "topic_id": "2.3",
+      "difficulty": 2,
+      "answers": [
+        {
+          "text": "3Ω",
+          "correct": true,
+          "explanation": "✅ Correct! Using Ohm's Law rearranged: R = V/I = 9V/3A = 3Ω",
+          "teaching_point": "Ohm's Law can be rearranged: V=IR becomes R=V/I or I=V/R"
+        },
+        {
+          "text": "27Ω",
+          "correct": false,
+          "explanation": "❌ This is V×I (9×3=27). But that gives POWER, not resistance! Use R = V/I = 9/3 = 3Ω",
+          "common_mistake": "Multiplying V×I (that's power P=VI, not resistance)"
+        },
+        {
+          "text": "0.33Ω",
+          "correct": false,
+          "explanation": "❌ You flipped the division: I/V instead of V/I. The correct formula is R = V/I = 9/3 = 3Ω",
+          "common_mistake": "Dividing I/V instead of V/I"
+        },
+        {
+          "text": "6Ω",
+          "correct": false,
+          "explanation": "❌ This is V-I (9-3=6). We don't subtract! Use division: R = V/I = 9/3 = 3Ω",
+          "common_mistake": "Subtracting instead of dividing"
+        }
+      ],
+      "solution_steps": [
+        "1. Given: V=9V, I=3A",
+        "2. Find: R (resistance)",
+        "3. Formula: R = V/I (Ohm's Law rearranged)",
+        "4. Substitute: R = 9V / 3A",
+        "5. Calculate: R = 3Ω",
+        "6. Check units: Volts/Amps = Ohms ✓"
+      ],
+      "lesson_reference": "level_2_ohms_law"
+    },
+    {
+      "id": 6,
+      "question_text": "What is the power dissipated by a 5Ω resistor carrying 2A of current?",
+      "question_type": "multiple_choice",
+      "topic_id": "3.2",
+      "difficulty": 3,
+      "answers": [
+        {
+          "text": "20W",
+          "correct": true,
+          "explanation": "✅ Correct! Using P = I²R: P = (2A)² × 5Ω = 4 × 5 = 20W",
+          "teaching_point": "When you know I and R, use P = I²R (don't forget to square the current!)"
+        },
+        {
+          "text": "10W",
+          "correct": false,
+          "explanation": "❌ This is I×R (2×5=10), but you forgot to SQUARE the current! P = I²R = 2² × 5 = 4 × 5 = 20W",
+          "common_mistake": "Forgetting to square the current in P=I²R"
+        },
+        {
+          "text": "2.5W",
+          "correct": false,
+          "explanation": "❌ This is R/I (5/2=2.5). That's not a power formula! Use P = I²R = 2² × 5 = 20W",
+          "common_mistake": "Using wrong formula entirely"
+        },
+        {
+          "text": "100W",
+          "correct": false,
+          "explanation": "❌ This looks like (I×R)² = (2×5)² = 100. But the formula is I²×R, not (I×R)². Correct: P = 2² × 5 = 20W",
+          "common_mistake": "Squaring the entire product instead of just the current"
+        }
+      ],
+      "solution_steps": [
+        "1. Given: I=2A, R=5Ω",
+        "2. Find: P (power)",
+        "3. Formula: P = I²R (we have I and R)",
+        "4. Square the current: I² = 2² = 4",
+        "5. Multiply: P = 4 × 5Ω = 20W",
+        "6. Check units: A² × Ω = W ✓"
+      ],
+      "lesson_reference": "level_3_power"
+    },
+    {
+      "id": 7,
+      "question_text": "In a series circuit, if the current is 2A and there are three resistors, what is the current through the second resistor?",
+      "question_type": "multiple_choice",
+      "topic_id": "4.1",
+      "difficulty": 1,
+      "answers": [
+        {
+          "text": "2A",
+          "correct": true,
+          "explanation": "✅ Correct! In series circuits, current is the SAME everywhere. If total current is 2A, every resistor has 2A flowing through it",
+          "teaching_point": "Series circuits: same current everywhere, voltages add up"
+        },
+        {
+          "text": "0.67A",
+          "correct": false,
+          "explanation": "❌ You might be dividing by 3 (2A/3 resistors). But current doesn't divide in series! It stays 2A through each resistor",
+          "common_mistake": "Thinking current divides in series (it divides in PARALLEL, not series)"
+        },
+        {
+          "text": "6A",
+          "correct": false,
+          "explanation": "❌ This is 2A×3 resistors = 6A. But current doesn't multiply! In series, current is identical through all components: 2A",
+          "common_mistake": "Multiplying current by number of resistors"
+        },
+        {
+          "text": "It depends on the resistor value",
+          "correct": false,
+          "explanation": "❌ In series, current is the same everywhere regardless of individual resistor values. The answer is always 2A",
+          "common_mistake": "Confusing series behavior with parallel behavior"
+        }
+      ],
+      "solution_steps": [
+        "1. Identify: Series circuit",
+        "2. Key rule: Current is SAME in all parts of series circuit",
+        "3. Total current: 2A",
+        "4. Current through R1: 2A",
+        "5. Current through R2: 2A",
+        "6. Current through R3: 2A",
+        "7. Remember: Series = one path, same current everywhere!"
+      ],
+      "lesson_reference": "level_4_series_circuits"
+    },
+    {
+      "id": 8,
+      "question_text": "In a parallel circuit with a 12V battery, what is the voltage across each branch?",
+      "question_type": "multiple_choice",
+      "topic_id": "5.1",
+      "difficulty": 1,
+      "answers": [
+        {
+          "text": "12V",
+          "correct": true,
+          "explanation": "✅ Correct! In parallel circuits, voltage is the SAME across all branches. Each branch experiences the full battery voltage: 12V",
+          "teaching_point": "Parallel circuits: same voltage across all branches, currents add up"
+        },
+        {
+          "text": "It depends on the resistance of the branch",
+          "correct": false,
+          "explanation": "❌ Voltage doesn't depend on resistance in parallel! Every branch gets the full 12V from the battery. Resistance affects CURRENT, not voltage",
+          "common_mistake": "Thinking voltage depends on resistance in parallel"
+        },
+        {
+          "text": "6V",
+          "correct": false,
+          "explanation": "❌ You might be dividing by 2 branches (12/2=6). But voltage doesn't divide in parallel! Each branch gets the full 12V",
+          "common_mistake": "Dividing voltage by number of branches"
+        },
+        {
+          "text": "4V",
+          "correct": false,
+          "explanation": "❌ This is 12V/3. Voltage doesn't divide in parallel circuits! In parallel, CURRENT divides, but voltage stays 12V across each branch",
+          "common_mistake": "Confusing parallel with series (voltage divides in series, not parallel)"
+        }
+      ],
+      "solution_steps": [
+        "1. Identify: Parallel circuit with 12V battery",
+        "2. Key rule: Voltage is SAME across all parallel branches",
+        "3. Battery voltage: 12V",
+        "4. Voltage across branch 1: 12V",
+        "5. Voltage across branch 2: 12V",
+        "6. Voltage across any branch: 12V",
+        "7. Remember: Parallel = multiple paths, same voltage, current divides!"
+      ],
+      "lesson_reference": "level_5_parallel_circuits"
+    },
+    {
+      "id": 9,
+      "question_text": "Convert 2500 milliamps (mA) to amps (A):",
+      "question_type": "multiple_choice",
+      "topic_id": "2.4",
+      "difficulty": 2,
+      "answers": [
+        {
+          "text": "2.5 A",
+          "correct": true,
+          "explanation": "✅ Correct! Milli means ÷1000. So 2500 mA ÷ 1000 = 2.5 A. Or move decimal 3 places left: 2500. → 2.500",
+          "teaching_point": "milli (m) means ×10⁻³ or ÷1000. kilo (k) means ×10³ or ×1000"
+        },
+        {
+          "text": "0.0025 A",
+          "correct": false,
+          "explanation": "❌ You divided by 1,000,000 instead of 1,000. That would be if you had 2500 microamps (μA). For mA, divide by 1000: 2500/1000 = 2.5A",
+          "common_mistake": "Confusing milli (÷1000) with micro (÷1,000,000)"
+        },
+        {
+          "text": "2,500,000 A",
+          "correct": false,
+          "explanation": "❌ You multiplied by 1000 instead of dividing! To go from smaller units (mA) to larger units (A), divide: 2500/1000 = 2.5A",
+          "common_mistake": "Multiplying instead of dividing when converting to larger units"
+        },
+        {
+          "text": "25 A",
+          "correct": false,
+          "explanation": "❌ You divided by 100 instead of 1000. Milli = ÷1000, not ÷100. Correct: 2500/1000 = 2.5A",
+          "common_mistake": "Dividing by wrong power of 10"
+        }
+      ],
+      "solution_steps": [
+        "1. Given: 2500 mA",
+        "2. Convert to: A (amps)",
+        "3. Remember: milli (m) = ÷1000 or ×10⁻³",
+        "4. Method 1: 2500 mA ÷ 1000 = 2.5 A",
+        "5. Method 2: Move decimal 3 places left: 2500.0 → 2.5",
+        "6. Answer: 2.5 A"
+      ],
+      "lesson_reference": "level_2_ohms_law"
+    },
+    {
+      "id": 10,
+      "question_text": "What circuit symbol represents a battery?",
+      "question_type": "multiple_choice",
+      "topic_id": "1.4",
+      "difficulty": 1,
+      "answers": [
+        {
+          "text": "Two parallel lines, one longer than the other",
+          "correct": true,
+          "explanation": "✅ Correct! Battery symbol: —||— (long line is positive +, short line is negative -)",
+          "teaching_point": "Longer line = positive terminal, shorter line = negative terminal"
+        },
+        {
+          "text": "A zigzag line",
+          "correct": false,
+          "explanation": "❌ A zigzag line (\/\/\\/\\/) represents a RESISTOR, not a battery. Battery is two parallel lines: —||—",
+          "common_mistake": "Confusing resistor and battery symbols"
+        },
+        {
+          "text": "A circle with an X inside",
+          "correct": false,
+          "explanation": "❌ That symbol represents a LIGHT BULB or lamp. Battery symbol is two parallel lines (one long, one short): —||—",
+          "common_mistake": "Confusing battery with light bulb symbol"
+        },
+        {
+          "text": "An arrow inside a circle",
+          "correct": false,
+          "explanation": "❌ That represents an AMMETER (current meter). Battery symbol is simpler: two parallel lines —||—",
+          "common_mistake": "Confusing battery with meter symbols"
+        }
+      ],
+      "solution_steps": [
+        "1. Battery symbol: Two parallel lines",
+        "2. Long line = positive (+) terminal",
+        "3. Short line = negative (-) terminal",
+        "4. Symbol looks like: —||—",
+        "5. Multiple cells in series = multiple pairs of lines",
+        "6. Remember: Longer line is always positive!"
+      ],
+      "lesson_reference": "level_1_big_three"
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+# Circuit Lab Topic Taxonomy
+# Hierarchical structure of all circuit concepts
+
+topics:
+  - id: "1"
+    name: "Fundamentals"
+    description: "Basic electricity concepts"
+    subtopics:
+      - id: "1.1"
+        name: "Voltage concepts"
+        description: "Understanding electrical potential and voltage"
+        target_accuracy: 0.85
+      - id: "1.2"
+        name: "Current concepts"
+        description: "Understanding electron flow and current"
+        target_accuracy: 0.85
+      - id: "1.3"
+        name: "Resistance concepts"
+        description: "Understanding opposition to current flow"
+        target_accuracy: 0.85
+      - id: "1.4"
+        name: "Circuit symbols"
+        description: "Reading and identifying schematic symbols"
+        target_accuracy: 0.90
+
+  - id: "2"
+    name: "Ohm's Law"
+    description: "The fundamental relationship V=IR"
+    subtopics:
+      - id: "2.1"
+        name: "Solve for V"
+        description: "Calculate voltage given current and resistance"
+        target_accuracy: 0.90
+      - id: "2.2"
+        name: "Solve for I"
+        description: "Calculate current given voltage and resistance"
+        target_accuracy: 0.90
+      - id: "2.3"
+        name: "Solve for R"
+        description: "Calculate resistance given voltage and current"
+        target_accuracy: 0.90
+      - id: "2.4"
+        name: "Unit conversions"
+        description: "Convert between mA/A, kΩ/Ω, mV/V, etc."
+        target_accuracy: 0.85
+
+  - id: "3"
+    name: "Power Calculations"
+    description: "Energy transfer and power in circuits"
+    subtopics:
+      - id: "3.1"
+        name: "P = V×I"
+        description: "Calculate power from voltage and current"
+        target_accuracy: 0.85
+      - id: "3.2"
+        name: "P = I²R"
+        description: "Calculate power from current and resistance"
+        target_accuracy: 0.85
+      - id: "3.3"
+        name: "P = V²/R"
+        description: "Calculate power from voltage and resistance"
+        target_accuracy: 0.85
+
+  - id: "4"
+    name: "Series Circuits"
+    description: "Circuits with one path for current"
+    subtopics:
+      - id: "4.1"
+        name: "Current in series"
+        description: "Current is the same everywhere in series"
+        target_accuracy: 0.90
+      - id: "4.2"
+        name: "Voltage division"
+        description: "Voltage divides across series components"
+        target_accuracy: 0.80
+      - id: "4.3"
+        name: "Total resistance (sum)"
+        description: "Calculate total resistance R_total = R₁ + R₂ + ..."
+        target_accuracy: 0.90
+      - id: "4.4"
+        name: "Power in series"
+        description: "Calculate power in series circuits"
+        target_accuracy: 0.75
+
+  - id: "5"
+    name: "Parallel Circuits"
+    description: "Circuits with multiple paths for current"
+    subtopics:
+      - id: "5.1"
+        name: "Voltage in parallel"
+        description: "Voltage is the same across parallel branches"
+        target_accuracy: 0.90
+      - id: "5.2"
+        name: "Current division"
+        description: "Current divides between parallel branches"
+        target_accuracy: 0.80
+      - id: "5.3"
+        name: "Total resistance (reciprocal)"
+        description: "Calculate 1/R_total = 1/R₁ + 1/R₂ + ..."
+        target_accuracy: 0.70
+      - id: "5.4"
+        name: "Power in parallel"
+        description: "Calculate power in parallel circuits"
+        target_accuracy: 0.75
+
+  - id: "6"
+    name: "Components"
+    description: "Circuit component identification and properties"
+    subtopics:
+      - id: "6.1"
+        name: "Resistor color codes"
+        description: "Decode resistor values from color bands"
+        target_accuracy: 0.90
+      - id: "6.2"
+        name: "Capacitors"
+        description: "Understanding capacitance and RC time constants"
+        target_accuracy: 0.80
+      - id: "6.3"
+        name: "Diodes"
+        description: "LED, Zener, Schottky, P-N junction diodes"
+        target_accuracy: 0.85
+      - id: "6.4"
+        name: "Inductors"
+        description: "Basic inductor properties"
+        target_accuracy: 0.75
+
+  - id: "7"
+    name: "Kirchhoff's Laws"
+    description: "Circuit analysis using KCL and KVL"
+    subtopics:
+      - id: "7.1"
+        name: "KCL (current law)"
+        description: "Sum of currents at a node equals zero"
+        target_accuracy: 0.75
+      - id: "7.2"
+        name: "KVL (voltage law)"
+        description: "Sum of voltages around a loop equals zero"
+        target_accuracy: 0.75
+
+  - id: "8"
+    name: "Advanced Topics"
+    description: "Competition-level circuit analysis"
+    subtopics:
+      - id: "8.1"
+        name: "Thevenin/Norton"
+        description: "Circuit equivalent models"
+        target_accuracy: 0.70
+      - id: "8.2"
+        name: "Wheatstone Bridge"
+        description: "Balanced bridge circuits"
+        target_accuracy: 0.75
+      - id: "8.3"
+        name: "RC time constants"
+        description: "Capacitor charging and discharging (τ = RC)"
+        target_accuracy: 0.80
+
+  - id: "9"
+    name: "Lab Skills"
+    description: "Hands-on circuit building and measurement"
+    subtopics:
+      - id: "9.1"
+        name: "Multimeter usage"
+        description: "Measuring voltage, current, and resistance"
+        target_accuracy: 0.85
+      - id: "9.2"
+        name: "Breadboard circuits"
+        description: "Building circuits on a breadboard"
+        target_accuracy: 0.80
+      - id: "9.3"
+        name: "Circuit troubleshooting"
+        description: "Finding and fixing circuit problems"
+        target_accuracy: 0.75
+
+# Mastery levels and their criteria
+mastery_levels:
+  novice:
+    min_accuracy: 0.0
+    min_attempts: 0
+    description: "Just starting to learn this topic"
+  developing:
+    min_accuracy: 0.60
+    min_attempts: 5
+    description: "Building understanding and skills"
+  proficient:
+    min_accuracy: 0.75
+    min_attempts: 10
+    description: "Solid understanding, ready for competition"
+  expert:
+    min_accuracy: 0.90
+    min_attempts: 15
+    description: "Excellent mastery of the topic"
+  master:
+    min_accuracy: 0.95
+    min_attempts: 20
+    description: "Complete mastery, teaching level"
