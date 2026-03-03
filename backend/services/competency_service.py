@@ -215,6 +215,10 @@ def calculate_trend(
     recent = attempts[:lookback_attempts]
     earlier = attempts[lookback_attempts:lookback_attempts * 2]
 
+    # Need both windows populated to calculate a trend
+    if not earlier:
+        return "stable"
+
     # Calculate accuracy for each
     recent_accuracy = sum(1 for a in recent if a.is_correct) / len(recent)
     earlier_accuracy = sum(1 for a in earlier if a.is_correct) / len(earlier)

@@ -94,5 +94,33 @@
 ---
 
 ## Completed Tasks
-(Completed tasks will be moved here with completion date)
+
+### 2026-02-07
+- [x] Create comprehensive question bank (200 questions across all 31 subtopics)
+  - Created `content/questions/generate_questions.py` - base question generator (97 questions)
+  - Created `content/questions/generate_extra_questions.py` - supplemental questions (51 more)
+  - Created `content/questions/generate_bonus.py` - final batch (52 more)
+  - Updated `content/questions/sample_questions.json` with 200 questions total
+  - Coverage: every topic from 1.1-9.3, difficulty levels 1-5
+- [x] Fix "No questions available" bug in practice modes
+  - Updated `backend/services/adaptive_learning.py` to always return a question
+  - Added retake fallback: when all questions have been seen, allows retaking past questions
+  - Never returns None from `select_next_question` if the DB has any questions
+- [x] Fix frontend to never show "No questions available"
+  - Replaced "No questions available" message with retake prompt UI
+  - Added `showRetakePrompt()` and `retakePractice()` functions to `practice.js`
+  - Added retake button styling to `main.css`
+  - Both "Retake Questions" and "Try Balanced Practice" options available
+- [x] Re-seeded database with 200 questions and verified all practice modes work
+
+### 2026-01-28
+- [x] Add Render deployment configuration
+  - Created `render.yaml` with service configuration
+  - Created `requirements.txt` for pip installation
+  - Created `runtime.txt` with Python version
+  - Created `Procfile` for production server
+  - Added `gunicorn` dependency to `pyproject.toml`
+  - Updated CORS settings to include Render domain
+  - Created `.gitignore` file
+  - Created `DEPLOYMENT_PLAN.md` documentation
 

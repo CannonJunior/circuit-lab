@@ -25,6 +25,9 @@ def select_next_question(
     """
     Select next question using adaptive algorithm.
 
+    Always returns a question - falls back to retaking past questions
+    when no unseen questions remain.
+
     Args:
         db: Database session.
         user_id: User ID.
@@ -42,6 +45,9 @@ def select_next_question(
     if not topic_weights:
         # No competency data yet, select random question
         question = select_random_question(db, topic_filter, difficulty)
+        # Reason: If even random selection returns None, the DB has no questions
+        if not question:
+            question = select_random_question(db, None, None)
         return question, "Starting your learning journey!"
 
     # Select topic based on weighted probability
@@ -59,14 +65,28 @@ def select_next_question(
     )
 
     if not question:
-        # Fallback to any available question
+        # Fallback to any available question (excluding recent)
         question = select_random_question(db, topic_filter, difficulty, recent_question_ids)
+
+    # Reason: If all questions have been answered recently, allow retakes
+    is_retake = False
+    if not question:
+        question = select_question_from_topic(db, selected_topic, difficulty, set())
+    if not question:
+        question = select_random_question(db, topic_filter, difficulty, None)
+    if not question:
+        # Reason: Last resort - any question in the DB, no filters
+        question = select_random_question(db, None, None, None)
+    if question and question.id in recent_question_ids:
+        is_retake = True
 
     # Generate context string
     competencies = get_user_competencies(db, user_id)
     topic_comp = next((c for c in competencies if c["topic_id"] == selected_topic), None)
 
-    if topic_comp and practice_mode == "weak_focus":
+    if is_retake:
+        context = "Retaking for practice - keep sharpening your skills!"
+    elif topic_comp and practice_mode == "weak_focus":
         context = f"Practicing: {topic_comp['topic_name']} (Your accuracy: {topic_comp['accuracy']:.0%})"
     elif topic_comp:
         context = f"Practicing: {topic_comp['topic_name']}"

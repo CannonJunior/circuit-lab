@@ -43,7 +43,8 @@ async function startPracticeMode(mode) {
         if (session.question) {
             displayQuestion(session.question);
         } else {
-            showMessage('No questions available yet. Check back later!');
+            // Reason: Never show "no questions" - offer to retake
+            showRetakePrompt(mode);
         }
     } catch (error) {
         console.error('Failed to start practice:', error);
@@ -246,13 +247,55 @@ document.getElementById('btn-next')?.addEventListener('click', async () => {
         if (response.question) {
             displayQuestion(response.question);
         } else {
-            showMessage('No more questions available. Great work!');
+            // Reason: Never show "no questions" - offer to retake
+            showRetakePrompt(currentMode);
         }
     } catch (error) {
         console.error('Failed to get next question:', error);
         showMessage('Error loading next question. Please try again.');
     }
 });
+
+/**
+ * Show retake prompt when all questions have been answered.
+ *
+ * Offers the user the option to retake past questions for continued practice.
+ *
+ * @param {string} mode - Current practice mode
+ */
+function showRetakePrompt(mode) {
+    const content = document.getElementById('question-content');
+    if (!content) return;
+
+    content.innerHTML = `
+        <div class="retake-prompt">
+            <p><strong>You've answered all available questions in this mode!</strong></p>
+            <p>Retaking questions is a great way to reinforce your knowledge and improve your scores.</p>
+            <button class="btn-retake" onclick="retakePractice('${mode}')">
+                Retake Questions
+            </button>
+            <button class="btn-retake btn-secondary" onclick="retakePractice('balanced')">
+                Try Balanced Practice
+            </button>
+        </div>
+    `;
+
+    // Hide submit/next buttons
+    document.getElementById('btn-submit')?.classList.add('hidden');
+    document.getElementById('btn-next')?.classList.add('hidden');
+}
+
+/**
+ * Retake practice questions in the given mode.
+ *
+ * Restarts the practice session allowing previously answered questions.
+ *
+ * @param {string} mode - Practice mode to retake
+ */
+async function retakePractice(mode) {
+    // Restart the practice session
+    await startPracticeMode(mode);
+}
 
 /**
  * Show message in question area.
@@ -270,5 +313,6 @@ function showMessage(message) {
 window.PracticeComponent = {
     startPracticeMode,
     displayQuestion,
-    selectAnswer
+    selectAnswer,
+    retakePractice
 };
